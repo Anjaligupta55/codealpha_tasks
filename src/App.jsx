@@ -2,6 +2,15 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import Dashboard from './pages/Dashboard';
+import Room from './pages/Room';
+import Whiteboard from './pages/Whiteboard';
+import FilesPage from './pages/FilesPage';
+import ChatPage from './pages/ChatPage';
+import ParticipantsPage from './pages/ParticipantsPage';
+import HistoryPage from './pages/HistoryPage';
+import SettingsPage from './pages/SettingsPage';
+import NotificationsPage from './pages/NotificationsPage';
 import AppLayout from './layouts/AppLayout';
 
 function App() {
@@ -15,14 +24,19 @@ function App() {
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />
         
+        {/* Huddle Room Route */}
+        <Route path="/room" element={<Room />} />
+        
         {/* Application Workspace Routes */}
         <Route path="/app" element={<AppLayout />}>
-          <Route index element={
-            <div className="card p-6">
-              <h2 className="text-base font-bold text-neutral-900 dark:text-white leading-tight">Workspace Dashboard</h2>
-              <p className="text-xs text-neutral-400 mt-1">This main area is configured as a React Router child slot inside AppLayout.</p>
-            </div>
-          } />
+          <Route index element={<Dashboard />} />
+          <Route path="whiteboard" element={<Whiteboard />} />
+          <Route path="files" element={<FilesPage />} />
+          <Route path="chat" element={<ChatPage />} />
+          <Route path="participants" element={<ParticipantsPage />} />
+          <Route path="history" element={<HistoryPage />} />
+          <Route path="settings" element={<SettingsPage />} />
+          <Route path="notifications" element={<NotificationsPage />} />
         </Route>
       </Routes>
     </BrowserRouter>

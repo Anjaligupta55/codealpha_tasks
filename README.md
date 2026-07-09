@@ -1,16 +1,34 @@
-# React + Vite
+# ConnectHub: Real-Time Communication Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ConnectHub is a collaborative real-time workspace integrating mesh video huddles, team channels chats, shared drives, and real-time whiteboard canvas boards.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📂 Repository Structure
 
-## React Compiler
+The workspace is organized into separate directories:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* **[frontend/](file:///c:/vs%2520code/intership_project/real-time-communication-app/frontend)**: React 19 + Vite app styling layout, meeting room components, and route managers.
+* **[backend/](file:///c:/vs%2520code/intership_project/real-time-communication-app/backend)**: Express + MongoDB Atlas API server managing auth pipelines and Socket.io WebRTC mesh signaling.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🚀 Getting Started
+
+### 1. Backend Server Setup
+Navigate to the backend folder, configure your database keys in `.env`, and start the Node process:
+```bash
+cd backend
+npm install
+npm start
+```
+*API server will start on Port: 5000.*
+
+### 2. Frontend React Setup
+Navigate to the frontend folder, install Vite components, and launch the hot-reload dev server:
+```bash
+cd frontend
+npm install
+npm run dev
+```
+*Vite web client will host on Port: 5173.*
